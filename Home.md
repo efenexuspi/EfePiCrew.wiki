@@ -1,3 +1,5 @@
+
+![1000472213](https://github.com/user-attachments/assets/a678c518-9ef3-45b9-9e58-7b6b53972e05)
 # EfePiCrew Wiki
 
 Welcome to the **EfePiCrew Wiki**—the heart of our vibrant community driving innovation and growth within the [efenexus.pi ecosystem](https://efenexuspi3192.pinet.com)! Powered by the [Pi Network](https://minepi.com), EfePiCrew is a dedicated crew of Pioneers united to mine Pi, build wealth, and collaborate on exciting projects like banking, swaps, and merchandise. Join us at 04:15 AM WAT on Friday, October 03, 2025, and be part of something extraordinary!
